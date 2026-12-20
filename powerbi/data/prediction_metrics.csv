@@ -1,0 +1,4 @@
+model,r2_future_posts,mae_er_pct_points
+Overall average,-0.028,1.344
+Average by platform+format,0.368,1.055
+Gradient boosting,0.646,0.657

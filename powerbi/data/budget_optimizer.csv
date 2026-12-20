@@ -1,0 +1,16 @@
+campaign_id,platform,campaign_name,current_daily_spend,optimal_daily_spend,change_pct,revenue_now,revenue_optimal
+C01,Google Search,Brand Keywords,10030.0,7510.0,-25.0,86173.0,81421.0
+C02,Google Search,Generic Skincare,13148.0,21311.0,62.0,45440.0,63965.0
+C03,Google Search,Competitor Keywords,6600.0,1980.0,-70.0,9916.0,4639.0
+C04,Meta Retargeting,Cart Abandoners,5267.0,10534.0,100.0,37339.0,52952.0
+C05,Meta Retargeting,Site Visitors 30d,7988.0,3449.0,-57.0,33486.0,26559.0
+C06,Meta Prospecting,Lookalike 1%,21301.0,39909.0,87.0,56858.0,97932.0
+C07,Meta Prospecting,Interest: Skincare,15305.0,17440.0,14.0,38868.0,43448.0
+C08,Meta Prospecting,Broad (Advantage+),13155.0,26310.0,100.0,38209.0,71647.0
+C09,Meta Prospecting,Reels Creative Test,8385.0,2516.0,-70.0,14306.0,4333.0
+C10,YouTube Ads,In-stream Skippable,17900.0,5370.0,-70.0,24447.0,8363.0
+C11,YouTube Ads,Shorts Ads,11194.0,3358.0,-70.0,23433.0,7192.0
+C12,YouTube Ads,Discovery,6154.0,1846.0,-70.0,9125.0,3069.0
+C13,Instagram Influencer,Micro-influencers,8763.0,17526.0,100.0,28416.0,52550.0
+C14,Instagram Influencer,Mid-tier creators,14109.0,4233.0,-70.0,29229.0,10242.0
+C15,Instagram Influencer,Giveaway collabs,5704.0,1711.0,-70.0,7121.0,2767.0

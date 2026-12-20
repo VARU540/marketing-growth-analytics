@@ -1,0 +1,18 @@
+platform,term,uplift_pct,ci_low,ci_high,p_value,significant
+Instagram,Format: Reel (vs Carousel),-31.566,-34.17,-28.859,0.0,Yes
+Instagram,Format: Static Image (vs Carousel),-48.91,-51.048,-46.679,0.0,Yes
+Instagram,Topic: Customer Review (vs Behind the Scenes),43.974,35.809,52.63,0.0,Yes
+Instagram,Topic: Founder Story (vs Behind the Scenes),17.097,9.089,25.693,0.0,Yes
+Instagram,Topic: Ingredient Education (vs Behind the Scenes),38.381,29.74,47.598,0.0,Yes
+Instagram,Topic: Offer / Sale (vs Behind the Scenes),-21.302,-26.319,-15.944,0.0,Yes
+Instagram,Topic: Product Demo (vs Behind the Scenes),34.637,26.662,43.115,0.0,Yes
+Instagram,Topic: Skincare Routine (vs Behind the Scenes),43.372,34.843,52.441,0.0,Yes
+Instagram,has_cta,-6.217,-9.028,-3.32,0.0,Yes
+YouTube,Format: Short (vs Long Video),-32.91,-37.287,-28.228,0.0,Yes
+YouTube,Topic: Customer Review (vs Behind the Scenes),40.647,23.8,59.785,0.0,Yes
+YouTube,Topic: Founder Story (vs Behind the Scenes),33.49,12.64,58.2,0.001,Yes
+YouTube,Topic: Ingredient Education (vs Behind the Scenes),40.802,22.969,61.221,0.0,Yes
+YouTube,Topic: Offer / Sale (vs Behind the Scenes),-25.561,-36.946,-12.122,0.0,Yes
+YouTube,Topic: Product Demo (vs Behind the Scenes),31.742,15.091,50.801,0.0,Yes
+YouTube,Topic: Skincare Routine (vs Behind the Scenes),39.272,22.313,58.583,0.0,Yes
+YouTube,has_cta,-3.368,-9.893,3.63,0.337,No

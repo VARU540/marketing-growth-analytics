@@ -1,0 +1,16 @@
+campaign_id,platform,campaign_name,objective,spend,orders,revenue,roas,cpa,ctr_pct,cvr_pct,aov,profit_after_ads
+C01,Google Search,Brand Keywords,Capture demand,7250218.0,72537,59565913.0,8.22,100.0,11.97,6.0,821.0,25511034.0
+C04,Meta Retargeting,Cart Abandoners,Retargeting,3993249.0,31631,26569127.0,6.65,126.0,2.99,6.0,840.0,10619771.0
+C05,Meta Retargeting,Site Visitors 30d,Retargeting,6283375.0,28718,23853199.0,3.8,219.0,2.8,4.5,831.0,6835884.0
+C02,Google Search,Generic Skincare,Prospecting,10874972.0,40849,35162782.0,3.23,266.0,4.49,2.2,861.0,8464558.0
+C13,Instagram Influencer,Micro-influencers,Awareness,7429499.0,27559,23207927.0,3.12,270.0,1.5,1.19,842.0,5334861.0
+C08,Meta Prospecting,Broad (Advantage+),Prospecting,8209580.0,27720,23878852.0,2.91,296.0,1.2,1.9,861.0,4923789.0
+C06,Meta Prospecting,Lookalike 1%,Prospecting,13587083.0,42608,36239597.0,2.67,319.0,1.2,1.8,851.0,6344695.0
+C07,Meta Prospecting,Interest: Skincare,Prospecting,12153877.0,35393,30107454.0,2.48,343.0,1.1,1.7,851.0,4405223.0
+C11,YouTube Ads,Shorts Ads,Awareness,6016238.0,14774,12561009.0,2.09,407.0,0.7,0.89,850.0,892317.0
+C14,Instagram Influencer,Mid-tier creators,Awareness,8717426.0,21353,18164055.0,2.08,408.0,1.4,1.1,851.0,1272804.0
+C09,Meta Prospecting,Reels Creative Test,Prospecting,3593442.0,7333,6150052.0,1.71,490.0,1.0,1.4,839.0,-210913.0
+C03,Google Search,Competitor Keywords,Prospecting,4124553.0,7082,6226838.0,1.51,582.0,4.01,1.49,879.0,-699792.0
+C12,YouTube Ads,Discovery,Awareness,4573926.0,7819,6713390.0,1.47,585.0,0.5,0.7,859.0,-881561.0
+C10,YouTube Ads,In-stream Skippable,Awareness,12247736.0,19119,16614191.0,1.36,641.0,0.4,0.6,869.0,-3109931.0
+C15,Instagram Influencer,Giveaway collabs,Awareness,3024179.0,4711,3762086.0,1.24,642.0,1.81,1.0,799.0,-955032.0

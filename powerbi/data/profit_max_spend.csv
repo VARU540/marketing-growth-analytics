@@ -1,0 +1,16 @@
+campaign_id,platform,campaign_name,verdict,current_daily_spend,profit_max_daily_spend
+C01,Google Search,Brand Keywords,CUT BACK,10030.0,9117.0
+C02,Google Search,Generic Skincare,SCALE UP,13148.0,26296.0
+C03,Google Search,Competitor Keywords,CUT BACK,6600.0,1320.0
+C04,Meta Retargeting,Cart Abandoners,SCALE UP,5267.0,10534.0
+C05,Meta Retargeting,Site Visitors 30d,CUT BACK,7988.0,4279.0
+C06,Meta Prospecting,Lookalike 1%,SCALE UP,21301.0,42602.0
+C07,Meta Prospecting,Interest: Skincare,SCALE UP,15305.0,30610.0
+C08,Meta Prospecting,Broad (Advantage+),SCALE UP,13155.0,26310.0
+C09,Meta Prospecting,Reels Creative Test,CUT BACK,8385.0,1677.0
+C10,YouTube Ads,In-stream Skippable,CUT BACK,17900.0,3580.0
+C11,YouTube Ads,Shorts Ads,SCALE UP,11194.0,22388.0
+C12,YouTube Ads,Discovery,CUT BACK,6154.0,1231.0
+C13,Instagram Influencer,Micro-influencers,SCALE UP,8763.0,17526.0
+C14,Instagram Influencer,Mid-tier creators,CUT BACK,14109.0,13300.0
+C15,Instagram Influencer,Giveaway collabs,CUT BACK,5704.0,1141.0

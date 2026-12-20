@@ -1,0 +1,16 @@
+campaign_id,platform,campaign_name,elasticity_b,b_ci_low,b_ci_high,k,current_daily_spend,avg_roas_now,marginal_roas_now,r2,verdict
+C01,Google Search,Brand Keywords,0.196,0.168,0.223,14161.732362198904,10030,8.56,1.68,0.544,CUT BACK
+C02,Google Search,Generic Skincare,0.708,0.666,0.749,55.11728930149669,13148,3.44,2.44,0.705,SCALE UP
+C03,Google Search,Competitor Keywords,0.631,0.556,0.707,38.567810408179824,6600,1.51,0.95,0.373,CUT BACK
+C04,Meta Retargeting,Cart Abandoners,0.504,0.469,0.539,497.1634841871906,5267,7.07,3.56,0.596,SCALE UP
+C05,Meta Retargeting,Site Visitors 30d,0.276,0.24,0.313,2804.102820146294,7988,4.21,1.16,0.499,CUT BACK
+C06,Meta Prospecting,Lookalike 1%,0.866,0.826,0.905,10.148415583767115,21301,2.66,2.3,0.817,SCALE UP
+C07,Meta Prospecting,Interest: Skincare,0.853,0.817,0.89,10.469587636794989,15305,2.55,2.17,0.814,SCALE UP
+C08,Meta Prospecting,Broad (Advantage+),0.907,0.859,0.956,7.016925808541052,13155,2.92,2.65,0.745,SCALE UP
+C09,Meta Prospecting,Reels Creative Test,0.992,0.892,1.093,1.8340428029687645,8385,1.71,1.7,0.661,CUT BACK
+C10,YouTube Ads,In-stream Skippable,0.891,0.846,0.936,3.9712799847198617,17900,1.36,1.22,0.757,CUT BACK
+C11,YouTube Ads,Shorts Ads,0.981,0.928,1.033,2.499007273763226,11194,2.09,2.05,0.738,SCALE UP
+C12,YouTube Ads,Discovery,0.905,0.834,0.977,3.396548006958734,6154,1.49,1.35,0.57,CUT BACK
+C13,Instagram Influencer,Micro-influencers,0.887,0.84,0.934,9.045399435742345,8763,3.23,2.87,0.778,SCALE UP
+C14,Instagram Influencer,Mid-tier creators,0.871,0.824,0.919,7.1055473654028924,14109,2.08,1.81,0.742,CUT BACK
+C15,Instagram Influencer,Giveaway collabs,0.785,0.668,0.902,8.01542317326465,5704,1.25,0.98,0.356,CUT BACK

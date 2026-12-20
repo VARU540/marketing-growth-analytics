@@ -1,0 +1,36 @@
+platform,format,topic,posts,median_er_pct,median_reach,clicks_per_1k,play
+Instagram,Carousel,Ingredient Education,34,7.378,18336.5,3.845,"Community builder (engages, few clicks)"
+Instagram,Carousel,Skincare Routine,59,7.036,24601.0,4.604,Star: engages AND sells
+Instagram,Carousel,Customer Review,39,6.917,19587.0,6.507,Star: engages AND sells
+Instagram,Carousel,Product Demo,31,6.508,21796.0,5.592,Star: engages AND sells
+Instagram,Carousel,Founder Story,25,5.491,17353.0,3.101,"Community builder (engages, few clicks)"
+Instagram,Reel,Ingredient Education,60,4.582,44744.5,3.456,"Community builder (engages, few clicks)"
+Instagram,Reel,Skincare Routine,67,4.567,65960.0,4.215,"Community builder (engages, few clicks)"
+Instagram,Reel,Customer Review,73,4.528,53569.0,6.083,Star: engages AND sells
+Instagram,Carousel,Behind the Scenes,28,4.417,17392.0,2.594,"Community builder (engages, few clicks)"
+Instagram,Reel,Product Demo,56,4.204,48174.5,5.856,Star: engages AND sells
+Instagram,Reel,Founder Story,34,3.701,44586.5,3.137,"Community builder (engages, few clicks)"
+Instagram,Static Image,Customer Review,37,3.557,15106.0,6.322,"Sales driver (clicks, lower engagement)"
+Instagram,Carousel,Offer / Sale,28,3.538,15009.0,8.103,"Sales driver (clicks, lower engagement)"
+Instagram,Static Image,Skincare Routine,52,3.478,17617.0,4.682,"Sales driver (clicks, lower engagement)"
+Instagram,Reel,Behind the Scenes,48,3.417,38113.5,2.356,Rethink / reduce
+Instagram,Static Image,Product Demo,31,3.342,18165.0,5.616,"Sales driver (clicks, lower engagement)"
+Instagram,Static Image,Founder Story,17,3.124,11960.0,2.676,Rethink / reduce
+Instagram,Static Image,Ingredient Education,36,3.023,13841.5,3.919,Rethink / reduce
+Instagram,Reel,Offer / Sale,41,2.58,33155.0,7.453,"Sales driver (clicks, lower engagement)"
+Instagram,Static Image,Behind the Scenes,27,2.375,13110.0,2.526,Rethink / reduce
+Instagram,Static Image,Offer / Sale,17,2.057,9677.0,8.94,"Sales driver (clicks, lower engagement)"
+YouTube,Long Video,Customer Review,20,5.462,13438.5,6.989,Star: engages AND sells
+YouTube,Long Video,Skincare Routine,21,5.269,12754.0,4.147,"Community builder (engages, few clicks)"
+YouTube,Long Video,Ingredient Education,14,4.66,12779.0,3.812,"Community builder (engages, few clicks)"
+YouTube,Long Video,Product Demo,11,4.496,17066.0,5.659,Star: engages AND sells
+YouTube,Long Video,Founder Story,8,4.443,14923.0,2.125,"Community builder (engages, few clicks)"
+YouTube,Long Video,Behind the Scenes,17,3.809,12773.0,2.028,"Community builder (engages, few clicks)"
+YouTube,Short,Ingredient Education,32,3.653,50834.5,3.392,"Community builder (engages, few clicks)"
+YouTube,Short,Customer Review,26,3.532,45566.0,6.995,"Sales driver (clicks, lower engagement)"
+YouTube,Short,Skincare Routine,34,3.477,61407.0,5.462,"Sales driver (clicks, lower engagement)"
+YouTube,Short,Product Demo,26,3.317,49125.0,5.214,"Sales driver (clicks, lower engagement)"
+YouTube,Short,Founder Story,10,3.038,37270.5,3.397,Rethink / reduce
+YouTube,Long Video,Offer / Sale,14,2.944,13247.5,7.903,"Sales driver (clicks, lower engagement)"
+YouTube,Short,Behind the Scenes,15,2.672,42465.0,2.023,Rethink / reduce
+YouTube,Short,Offer / Sale,12,1.857,57562.5,8.803,"Sales driver (clicks, lower engagement)"
